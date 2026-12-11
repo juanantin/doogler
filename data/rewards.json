@@ -25,10 +25,10 @@
   "marketCap": 3310,
   "liquidity": 3338.92,
   "volume24h": 288.84,
-  "updatedAt": "2026-12-10T17:59:50.510Z",
+  "updatedAt": "2026-12-11T09:09:07.200Z",
   "meta": {
     "synced": false,
-    "blocksBehind": 16336731,
-    "kexPriceUsd": 272.96
+    "blocksBehind": 16609584,
+    "kexPriceUsd": 267.76
   }
 }
